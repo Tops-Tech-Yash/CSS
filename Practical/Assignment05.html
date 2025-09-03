@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Responsive Webpage Assignment</title>
+        <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    nav {
+      background: #333;
+      color: #fff;
+      padding: 1rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: end;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .content {
+      display: flex;
+      padding: 2rem;
+      gap: 20px;
+    }
+
+    .column {
+      flex: 1;
+      padding: 1rem;
+      background: #f4f4f4;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+      }
+
+      .content {
+        flex-direction: column; 
+      }
+
+      .column {
+        font-size: 1rem;
+        padding: 1.5rem; 
+      }
+
+      footer {
+        font-size: 0.9rem;
+        padding: 1.2rem;
+      }
+    }
+  </style>
+    </head>
+    <body>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section class="content">
+            <div class="column">
+                <h2>Column 1</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Consequuntur iusto quam nobis suscipit perspiciatis
+                    quisquam. Sit debitis libero quibusdam consequatur! Dolores
+                    nobis rem ipsum neque iure error voluptas, ea deserunt qui
+                    tempore aspernatur nulla nesciunt. Consequatur laborum nam
+                    voluptate aut ducimus! Delectus minus culpa ex, perspiciatis
+                    veniam hic nobis quasi odio. Ducimus et repellendus maxime
+                    eligendi. Minus tenetur, similique provident ullam
+                    temporibus totam aperiam eaque vel. Numquam enim consequatur
+                    ad quaerat officia exercitationem culpa placeat nesciunt
+                    eaque, cum corporis voluptatem suscipit facere nihil cumque
+                    eum ut labore aspernatur amet repellat iste! Sequi totam et
+                    nemo quidem, cum voluptas? Quia eos sed vitae omnis fugiat.
+                    Nam eligendi numquam perferendis quisquam voluptas, quidem
+                    aperiam est voluptatibus incidunt, provident nisi magni
+                    porro! Quibusdam, suscipit. Expedita, iusto saepe molestias
+                    quaerat similique ullam provident unde iste ipsa consequatur
+                    omnis delectus error, hic, veritatis quidem in dignissimos
+                    mollitia! Nesciunt error, praesentium labore dignissimos
+                    incidunt harum nobis!
+                </p>
+            </div>
+            <div class="column">
+                <h2>Column 2</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Consequuntur iusto quam nobis suscipit perspiciatis
+                    quisquam. Sit debitis libero quibusdam consequatur! Dolores
+                    nobis rem ipsum neque iure error voluptas, ea deserunt qui
+                    tempore aspernatur nulla nesciunt. Consequatur laborum nam
+                    voluptate aut ducimus! Delectus minus culpa ex, perspiciatis
+                    veniam hic nobis quasi odio. Ducimus et repellendus maxime
+                    eligendi. Minus tenetur, similique provident ullam
+                    temporibus totam aperiam eaque vel. Numquam enim consequatur
+                    ad quaerat officia exercitationem culpa placeat nesciunt
+                    eaque, cum corporis voluptatem suscipit facere nihil cumque
+                    eum ut labore aspernatur amet repellat iste! Sequi totam et
+                    nemo quidem, cum voluptas? Quia eos sed vitae omnis fugiat.
+                    Nam eligendi numquam perferendis quisquam voluptas, quidem
+                    aperiam est voluptatibus incidunt, provident nisi magni
+                    porro! Quibusdam, suscipit. Expedita, iusto saepe molestias
+                    quaerat similique ullam provident unde iste ipsa consequatur
+                    omnis delectus error, hic, veritatis quidem in dignissimos
+                    mollitia! Nesciunt error, praesentium labore dignissimos
+                    incidunt harum nobis!
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Responsive Webpage | All Rights Reserved</p>
+        </footer>
+
+    </body>
+</html>

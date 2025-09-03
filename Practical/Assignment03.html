@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox Website Layout Assignment</title>
+        <style>
+            *{
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column; 
+      min-height: 100vh;
+    }
+
+    header, footer {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .container {
+      display: flex;
+      flex: 1; 
+    }
+
+
+    .sidebar {
+      background: #f4f4f4;
+      padding: 1rem;
+      flex: 1; 
+      max-width: 200px;
+    }
+
+    .main {
+      background: #ddd;
+      padding: 1rem;
+      flex: 3; 
+      display: flex;
+      justify-content: center; 
+      align-items: center;     
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column; 
+      }
+      .sidebar {
+        max-width: 100%;
+      }
+    }
+  </style>
+    </head>
+    <body>
+        <header>
+            <h1>Header</h1>
+        </header>
+
+        <div class="container">
+            <aside class="sidebar">
+                <p>Sidebar content</p>
+            </aside>
+            <main class="main">
+                <p>Main content area</p>
+            </main>
+        </div>
+
+        <footer>
+            <p>Footer</p>
+        </footer>
+    </body>
+</html>
